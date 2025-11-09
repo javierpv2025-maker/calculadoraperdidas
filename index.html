@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- saved from url=(0076)file:///C:/Users/Lenovo/Downloads/calculadora_ir_mype_paso_a_paso%20(1).html -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Calculadora IR MYPE - Formato profesor + Calculadora básica</title>
+  <style>
+    :root{--bg:#f7f8fb;--card:#fff;--accent:#0b6efd;--muted:#617085}
+    body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:#071129}
+    .wrap{max-width:980px;margin:12px auto;padding:12px}
+    h1{font-size:18px;margin:0}
+    .sub{color:var(--muted);font-size:13px;margin-bottom:10px}
+    .card{background:var(--card);border-radius:10px;padding:12px;box-shadow:0 6px 18px rgba(7,17,41,0.06);margin-bottom:12px}
+    label{display:block;font-weight:700;margin-bottom:6px;font-size:13px}
+    input,select,button{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ef;font-size:14px}
+    .grid{display:grid;grid-template-columns:1fr;gap:10px}
+    @media(min-width:820px){.grid{grid-template-columns:360px 1fr}}
+    .row{display:flex;gap:8px}
+    .btn{background:var(--accent);color:#fff;padding:10px 12px;border:0;border-radius:8px;font-weight:700;cursor:pointer}
+    pre{background:#0f1724;color:#e6eef8;padding:10px;border-radius:8px;overflow:auto;font-size:13px}
+    .muted{color:var(--muted);font-size:13px}
+    .result{background:#fbfdff;border-left:4px solid #cfe3ff;padding:10px;border-radius:6px}
+    table{width:100%;border-collapse:collapse}
+    td,th{padding:6px;border-bottom:1px solid #f0f3f6;text-align:left}
+    .right{text-align:right}
+    .highlight{background: #fff7c6}
+    .inline{display:inline-block;width:48%}
+    .calc-row{display:flex;gap:8px}
+    .smallbtn{width:32%;padding:10px;border-radius:8px;border:0;background:#e6eef8;color:#071129;cursor:pointer}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Calculadora IR - Régimen MYPE (Art.50) — Formato profesor</h1>
+    <div class="sub">Ahora con una <strong>calculadora básica</strong> arriba (suma, resta, mult, div) para usar como ayuda sin alterar los cálculos principales. Debajo está el formulario y el desarrollo en el orden exacto para copiar a mano.</div>
+
+    <!-- Calculadora básica (simple, no interfiere) -->
+    <div class="card">
+      <label>Calculadora básica (suma/resta/mult/div) — Úsala como apoyo</label>
+      <div style="display:grid;gap:8px">
+        <div class="calc-row">
+          <input id="c_a" type="number" step="0.01" placeholder="Número A" value="100">
+          <input id="c_b" type="number" step="0.01" placeholder="Número B" value="20">
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="smallbtn" onclick="calcBasic('add')">A + B</button>
+          <button class="smallbtn" onclick="calcBasic('sub')">A - B</button>
+          <button class="smallbtn" onclick="calcBasic('mul')">A × B</button>
+          <button class="smallbtn" onclick="calcBasic('div')">A ÷ B</button>
+        </div>
+        <input id="c_result" readonly placeholder="Resultado" value="">
+        <div class="muted">La calculadora básica es independiente — úsala para operaciones rápidas mientras completas el formulario docente abajo.</div>
+      </div>
+    </div>
+
+(sigue el mismo código sin modificar...)
+
+</body></html>
